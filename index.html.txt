@@ -1,0 +1,8 @@
+<!doctype html>
+<html>
+<head><title>Team Demo</title></head>
+<body>
+  <h1>SUT Team Demo</h1>
+  <p>Commit by Member 3</p>
+</body>
+</html>
